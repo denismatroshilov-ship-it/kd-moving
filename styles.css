@@ -245,7 +245,8 @@ button, input, textarea, select { font: inherit; }
   display: block;
 }
 .kd-cinema-fallback { object-fit: cover; object-position: 50% 8%; z-index: 0; }
-.kd-cinema-canvas { z-index: 1; }
+.kd-cinema-canvas { z-index: 1; opacity: 0; transition: opacity 0.22s ease; }
+.kd-cinema-canvas.is-ready { opacity: 1; }
 .kd-cinema-video { object-fit: cover; object-position: 50% 24%; z-index: 2; opacity: 0; pointer-events: none; transition: opacity 0.26s ease; }
 .kd-cinema-video.is-playing { opacity: 1; }
 

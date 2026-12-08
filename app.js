@@ -1610,6 +1610,7 @@
     const fx = mobileMode ? 0.47 : 0.5;
     const fy = mobileMode ? 0.04 + (1 - introW) * 0.4 : 0.02 + (1 - introW) * 0.46;
     ctx.drawImage(img, (cw - dw) * fx, (ch - dh) * fy, dw, dh);
+    if (!canvas.classList.contains("is-ready")) canvas.classList.add("is-ready");
     lastW = cw;
     lastH = ch;
   }
