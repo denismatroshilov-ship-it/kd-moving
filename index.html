@@ -2,18 +2,33 @@
 <html lang="ru" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Переезды в Хайфе и Крайот | K&amp;D Moving</title>
-  <meta name="description" content="Квартирные переезды и бережная перевозка мебели, техники и упакованных коробок в Хайфе и Крайот. Обсудите детали на русском, иврите или английском.">
+  <meta name="description" content="Квартирные переезды и бережная перевозка упакованных коробок, мебели и бытовой техники в Хайфе и Крайот. Честная фиксированная цена заранее. Русский, עברית, English.">
   <meta name="theme-color" content="#090712">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://denismatroshilov-ship-it.github.io/kd-moving/">
+  <link rel="alternate" hreflang="ru" href="https://denismatroshilov-ship-it.github.io/kd-moving/?lang=ru">
+  <link rel="alternate" hreflang="he" href="https://denismatroshilov-ship-it.github.io/kd-moving/?lang=he">
+  <link rel="alternate" hreflang="en" href="https://denismatroshilov-ship-it.github.io/kd-moving/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://denismatroshilov-ship-it.github.io/kd-moving/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="K&amp;D Moving">
+  <meta property="og:url" content="https://denismatroshilov-ship-it.github.io/kd-moving/">
   <meta property="og:title" content="Переезды в Хайфе и Крайот | K&amp;D Moving">
-  <meta property="og:description" content="Квартирные переезды и бережная перевозка мебели, техники и упакованных коробок в Хайфе и Крайот.">
-  <meta property="og:image" content="./assets/og-image.png">
+  <meta property="og:description" content="Бережная перевозка упакованных коробок, мебели и техники в Хайфе, Крайот, Нешере, Тират-Кармеле и Акко. Согласуем точную цену заранее без сюрпризов.">
+  <meta property="og:image" content="https://denismatroshilov-ship-it.github.io/kd-moving/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_IL">
+  <meta property="og:locale:alternate" content="he_IL">
+  <meta property="og:locale:alternate" content="en_IL">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Переезды в Хайфе и Крайот | K&amp;D Moving">
+  <meta name="twitter:description" content="Бережная перевозка упакованных коробок, мебели и техники в Хайфе и Крайот. Русский, עברית, English.">
+  <meta name="twitter:image" content="https://denismatroshilov-ship-it.github.io/kd-moving/assets/og-image.png">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preload" as="image" href="./assets/hero-poster.webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap">
@@ -23,9 +38,19 @@
     "@context": "https://schema.org",
     "@type": "MovingCompany",
     "name": "K&D Moving",
+    "url": "https://denismatroshilov-ship-it.github.io/kd-moving/",
+    "image": "https://denismatroshilov-ship-it.github.io/kd-moving/assets/og-image.png",
     "telephone": "+972 50-320-0716",
     "areaServed": ["Haifa", "Kiryat Ata", "Kiryat Bialik", "Kiryat Motzkin", "Kiryat Yam", "Nesher", "Tirat Carmel", "Akko"],
-    "availableLanguage": ["Russian", "Hebrew", "English"]
+    "availableLanguage": ["Russian", "Hebrew", "English"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    ]
   }
   </script>
 </head>
@@ -39,14 +64,14 @@
           <span class="kd-brand-badge">K&amp;D</span>
           <span>Moving</span>
         </a>
-        <nav class="kd-client-navigation" aria-label="Навигация">
+        <nav class="kd-client-navigation" id="kd-main-nav" aria-label="Навигация">
           <a href="#services" data-i18n="services">Услуги</a>
           <a href="#areas" data-i18n="areas">Районы</a>
           <a href="#request" data-i18n="inquiry">Обсудить переезд</a>
           <a href="#faq" data-i18n="faq">Вопросы</a>
         </nav>
         <div class="kd-client-header-actions">
-          <div class="kd-client-languages" role="group" aria-label="Язык">
+          <div class="kd-client-languages" id="kd-lang-group" role="group" aria-label="Выбор языка">
             <button type="button" data-lang="ru" aria-pressed="true">Русский</button>
             <button type="button" data-lang="he" aria-pressed="false">עברית</button>
             <button type="button" data-lang="en" aria-pressed="false">English</button>
@@ -57,22 +82,38 @@
     </header>
 
     <main id="main">
-      <!-- ACT 1: 60 FPS Canvas Scroll Cinema -->
+      <!-- ACT 1: True 2K (2560x1440) Scroll Cinema + Native 2K 24fps Playback -->
       <section class="kd-cinema-track" id="cinema" aria-label="K&amp;D Moving Haifa">
         <div class="kd-cinema-sticky">
-          <img class="kd-cinema-fallback" src="./assets/hero-poster.webp" alt="" decoding="async" fetchpriority="high">
+          <img class="kd-cinema-fallback" src="./assets/hero-poster.webp" alt="" width="2560" height="1440" decoding="async" fetchpriority="high">
           <canvas class="kd-cinema-canvas" id="kd-canvas" aria-hidden="true"></canvas>
+          <video class="kd-cinema-video" id="kd-video" src="./assets/kd-film-2k.mp4" poster="./assets/hero-poster.webp" playsinline muted loop preload="none" aria-hidden="true"></video>
           <div class="kd-cinema-scrim" aria-hidden="true"></div>
           <div class="kd-film-grain" aria-hidden="true"></div>
-          <div class="kd-progress-rail" aria-hidden="true"><span id="kd-progress-beam"></span></div>
 
-          <div class="kd-client-audio">
-            <audio id="kd-audio" src="./assets/kd-coastal-ambience.mp3" preload="none" loop></audio>
-            <button type="button" id="kd-audio-btn" aria-pressed="false">
-              <span class="kd-audio-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span id="kd-audio-label">Звук</span>
+          <div class="kd-progress-rail" aria-hidden="true">
+            <span id="kd-progress-beam"></span>
+            <div class="kd-progress-dots" id="kd-progress-dots">
+              <i data-at="0.02"></i>
+              <i data-at="0.28"></i>
+              <i data-at="0.58"></i>
+              <i data-at="0.88"></i>
+            </div>
+          </div>
+
+          <div class="kd-cinema-controls">
+            <button type="button" class="kd-ctrl-pill" id="kd-play-btn" aria-pressed="false">
+              <span class="kd-play-icon" id="kd-play-icon" aria-hidden="true">▶</span>
+              <span id="kd-play-label">Фильм 2K</span>
             </button>
-            <p id="kd-audio-err" role="status" hidden></p>
+            <div class="kd-client-audio">
+              <audio id="kd-audio" src="./assets/kd-coastal-ambience.mp3" preload="none" loop></audio>
+              <button type="button" class="kd-ctrl-pill" id="kd-audio-btn" aria-pressed="false">
+                <span class="kd-audio-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span id="kd-audio-label">Звук</span>
+              </button>
+              <p id="kd-audio-err" role="status" hidden></p>
+            </div>
           </div>
 
           <div class="kd-cinema-hero-wrap">
@@ -98,9 +139,9 @@
           <div class="kd-preloader" id="kd-preloader" role="status" aria-live="polite">
             <div class="kd-preloader-inner">
               <span class="kd-preloader-logo" dir="ltr">K&amp;D <em>MOVING</em></span>
-              <div class="kd-preloader-bar"><span id="kd-preload-fill" style="width:12%"></span></div>
+              <div class="kd-preloader-bar"><span id="kd-preload-fill" style="width:16%"></span></div>
               <p class="kd-preloader-meta">
-                <span data-i18n="preloaderLabel">Загрузка сцены</span>
+                <span data-i18n="preloaderLabel">Загрузка сцены 2K</span>
                 <strong id="kd-preload-pct">0%</strong>
               </p>
             </div>
@@ -108,7 +149,12 @@
         </div>
       </section>
 
-      <!-- ACT 2: Fendale Clip-Path Reveal + Manuport Horizontal Editorial Rail -->
+      <!-- TRUST STRIP -->
+      <section class="kd-trust-strip" aria-label="Преимущества K&amp;D Moving" id="kd-trust-strip">
+        <div class="kd-shell kd-trust-grid" id="kd-trust-grid"></div>
+      </section>
+
+      <!-- ACT 2: Clip-Path Reveal + Horizontal Editorial Rail -->
       <section id="services" class="kd-section kd-services-reveal" aria-labelledby="services-title">
         <div class="kd-shell">
           <div class="kd-section-top">
@@ -126,7 +172,7 @@
         </div>
       </section>
 
-      <!-- ACT 3A: Waabi / Aurora Care Standard -->
+      <!-- ACT 3A: Care Standard -->
       <section class="kd-section kd-standard" aria-labelledby="standard-title">
         <div class="kd-shell kd-split-grid">
           <div class="kd-heading">
@@ -137,7 +183,7 @@
           </div>
           <figure class="kd-feature-frame" id="kd-standard-preview">
             <div class="kd-feature-img-wrap">
-              <img id="kd-standard-img" src="./assets/hero-poster.webp" alt="" width="1280" height="720" loading="eager" decoding="async">
+              <img id="kd-standard-img" src="./assets/hero-poster.webp" alt="" width="1920" height="1080" loading="eager" decoding="async">
             </div>
             <figcaption id="kd-standard-caption" aria-live="polite"></figcaption>
           </figure>
@@ -201,7 +247,7 @@
         </div>
       </section>
 
-      <!-- ACT 4: Dark-Glass Move Scope Configurator -->
+      <!-- ACT 4: Dark-Glass Move Scope Configurator (Synced with PeopleCatcher Intake) -->
       <section id="request" class="kd-section kd-contact" aria-labelledby="request-title">
         <div class="kd-shell kd-contact-grid">
           <div class="kd-heading">
@@ -229,9 +275,9 @@
               <div class="kd-config-group">
                 <span class="kd-config-label" data-i18n="boxesLabel">Примерно коробок</span>
                 <div class="kd-stepper">
-                  <button type="button" id="kd-box-minus" aria-label="-5">−</button>
+                  <button type="button" id="kd-box-minus" aria-label="Минус 5 коробок">−</button>
                   <span id="kd-box-val" dir="ltr">12</span>
-                  <button type="button" id="kd-box-plus" aria-label="+5">+</button>
+                  <button type="button" id="kd-box-plus" aria-label="Плюс 5 коробок">+</button>
                 </div>
               </div>
               <div class="kd-config-group">
@@ -249,6 +295,14 @@
               </label>
               <label><span data-i18n="formTo">Куда</span>
                 <input name="to" id="kd-to-input" required maxlength="120" value="Кирьят-Моцкин">
+              </label>
+            </div>
+            <div class="kd-field-pair">
+              <label><span data-i18n="formFromFloor">Этаж (откуда)</span> <small>(<span data-i18n="formOptional">по желанию</span>)</small>
+                <input name="fromFloor" id="kd-from-floor" maxlength="40" inputmode="text">
+              </label>
+              <label><span data-i18n="formToFloor">Этаж (куда)</span> <small>(<span data-i18n="formOptional">по желанию</span>)</small>
+                <input name="toFloor" id="kd-to-floor" maxlength="40" inputmode="text">
               </label>
             </div>
             <div class="kd-field-pair">
@@ -298,7 +352,7 @@
       </div>
     </footer>
 
-    <nav class="kd-mobile-bar" aria-label="Быстрый контакт">
+    <nav class="kd-mobile-bar" id="kd-mobile-bar" aria-label="Быстрый контакт">
       <a class="kd-btn-sunset" href="#request" data-i18n="inquiry">Обсудить переезд</a>
       <a class="kd-mobile-wa" id="kd-mobile-wa" href="https://wa.me/972503200716" target="_blank" rel="noopener noreferrer">WhatsApp<span aria-hidden="true">↗</span></a>
     </nav>

@@ -30,10 +30,10 @@
   const COPY = {
     ru: {
       pageTitle: "Переезды в Хайфе и Крайот | K&D Moving",
-      pageDesc: "Квартирные переезды и бережная перевозка мебели, техники и упакованных коробок в Хайфе и Крайот.",
+      pageDesc: "Квартирные переезды и бережная перевозка упакованных коробок, мебели и техники в Хайфе и Крайот.",
       title: "Переезды в Хайфе и Крайот",
       hero: "Аккуратно перевезём упакованные коробки, мебель и технику. Заранее обсудим список вещей, этажи, лифт и подъезд на обоих адресах.",
-      preloaderLabel: "Загрузка сцены",
+      preloaderLabel: "Загрузка сцены 2K",
       scrollHint: "Листайте вниз",
       skip: "Перейти к содержанию",
       services: "Услуги",
@@ -42,9 +42,26 @@
       inquiry: "Обсудить переезд",
       whatsapp: "Написать в WhatsApp",
       film: "Смотреть переезд",
+      play2k: "Фильм 2K",
+      pause2k: "Пауза",
       soundLabel: "Звук",
       soundPlaying: "Звук вкл.",
       soundFailed: "Звук не загрузился. Попробуйте ещё раз.",
+      trustItems: [
+        "Хайфа, Крайот, Нешер, Тират-Кармель, Акко",
+        "Русский · עברית · English",
+        "Финальная цена заранее — без доплат",
+        "Бережная перевозка коробок, мебели и техники",
+      ],
+      ariaNav: "Основная навигация",
+      ariaLang: "Выбор языка",
+      ariaPrev: "Предыдущая карточка",
+      ariaNext: "Следующая карточка",
+      ariaMap: "Интерактивная карта Хайфы и Крайот",
+      ariaTrust: "Преимущества K&D Moving",
+      ariaMobileBar: "Быстрая связь",
+      ariaBoxMinus: "Уменьшить на 5 коробок",
+      ariaBoxPlus: "Увеличить на 5 коробок",
       serviceEyebrow: "Направления перевозки",
       serviceTitle: "Вещи, которые мы перевозим",
       serviceIntro: "Специализируемся на самой перевозке: аккуратно загружаем готовые вещи, фиксируем в кузове и расставляем в новой квартире.",
@@ -82,13 +99,16 @@
       packingOption: "Нужна отдельная бригада для упаковки квартиры до переезда (обсуждается и оплачивается отдельно)",
       formFrom: "Откуда",
       formTo: "Куда",
+      formFromFloor: "Этаж (откуда)",
+      formToFloor: "Этаж (куда)",
+      formFloorHint: "например: 3",
       formArea: "Город или район",
       formName: "Имя",
       formPhone: "Телефон",
       formDate: "Желаемая дата",
       formOptional: "по желанию",
       formDetails: "Дополнительные детали",
-      formDetailHint: "Напишите этажи, узкие проходы или любые особенности вещей.",
+      formDetailHint: "Напишите улицу, размер лифта, узкие проходы или особенности вещей.",
       openDraft: "Отправить в WhatsApp",
       copySummary: "Скопировать список",
       copied: "Список скопирован. Можно вставить его в WhatsApp или SMS.",
@@ -101,6 +121,7 @@
       sAccess: "Доступ",
       sPacking: "Упаковка",
       sPackingYes: "Нужна отдельная бригада до переезда",
+      sFloor: "этаж",
       questions: [
         { q: "Почему на сайте нет калькулятора с ценой?", a: "В переезде цену определяют реальные условия: точный список вещей, этажи, размер лифта, проходы и подъезд к дому. Вместо неточной цифры с сайта мы быстро проверяем детали и фото и согласуем честную финальную стоимость заранее." },
         { q: "Входит ли упаковка и сборка квартиры в перевозку?", a: "Нет. Мы приезжаем за вещами, уже готовыми к погрузке. Если нужна помощь с упаковкой квартиры в коробки до переезда, мы можем организовать отдельную команду помощников — условия и стоимость упаковки обсуждаются отдельно." },
@@ -113,7 +134,7 @@
       pageDesc: "הובלות דירה והובלה זהירה של ארגזים ארוזים, רהיטים ומכשירי חשמל בחיפה ובקריות.",
       title: "הובלות דירה בחיפה ובקריות",
       hero: "מובילים בזהירות ארגזים ארוזים, רהיטים ומכשירי חשמל. מתאמים מראש את רשימת הפריטים, הקומות, המעליות והגישה בשתי הכתובות.",
-      preloaderLabel: "טוען סצנה",
+      preloaderLabel: "טוען סצנה ב-2K",
       scrollHint: "גללו למטה",
       skip: "דילוג לתוכן",
       services: "שירותים",
@@ -122,9 +143,26 @@
       inquiry: "תיאום הובלה",
       whatsapp: "כתבו לנו בוואטסאפ",
       film: "צפו במהלך ההובלה",
+      play2k: "סרטון 2K",
+      pause2k: "השהה",
       soundLabel: "צליל",
       soundPlaying: "צליל פעיל",
       soundFailed: "הצליל לא נטען. נסו שוב.",
+      trustItems: [
+        "חיפה, הקריות, נשר, טירת כרמל ועכו",
+        "עברית · Русский · English",
+        "מחיר סגור מראש — בלי הפתעות בשטח",
+        "הובלה זהירה של ארגזים, רהיטים וחשמל",
+      ],
+      ariaNav: "ניווט ראשי",
+      ariaLang: "בחירת שפה",
+      ariaPrev: "כרטיס קודם",
+      ariaNext: "כרטיס הבא",
+      ariaMap: "מפת אזור השירות של חיפה והקריות",
+      ariaTrust: "יתרונות K&D Moving",
+      ariaMobileBar: "קשר מהיר",
+      ariaBoxMinus: "הפחתת 5 ארגזים",
+      ariaBoxPlus: "הוספת 5 ארגזים",
       serviceEyebrow: "תחומי הובלה",
       serviceTitle: "מה אנחנו מובילים",
       serviceIntro: "מתמחים בהובלה עצמה: מעמיסים פריטים מוכנים בזהירות, מקבעים במשאית ומניחים במקום המבוקש בבית החדש.",
@@ -162,13 +200,16 @@
       packingOption: "דרוש צוות אריזה נפרד לפני המעבר (בתיאום ובתמחור נפרד)",
       formFrom: "מאיפה",
       formTo: "לאן",
+      formFromFloor: "קומה (מוצא)",
+      formToFloor: "קומה (יעד)",
+      formFloorHint: "לדוגמה: 3",
       formArea: "עיר או שכונה",
       formName: "שם",
       formPhone: "טלפון",
       formDate: "תאריך רצוי",
       formOptional: "לא חובה",
       formDetails: "פרטים נוספים",
-      formDetailHint: "ציינו קומות, מעברים צרים או הערות חשובות לגבי הפריטים.",
+      formDetailHint: "ציינו רחוב, גודל מעלית, מעברים צרים או הערות חשובות.",
       openDraft: "שליחה בוואטסאפ",
       copySummary: "העתקת הרשימה",
       copied: "הרשימה הועתקה. אפשר להדביק אותה בוואטסאפ או בהודעה.",
@@ -181,6 +222,7 @@
       sAccess: "גישה",
       sPacking: "אריזה",
       sPackingYes: "צוות אריזה נפרד לפני ההובלה",
+      sFloor: "קומה",
       questions: [
         { q: "למה אין באתר מחשבון מחירים?", a: "מחיר הובלה תלוי בתנאים האמיתיים בשטח: רשימת פריטים, קומות, גודל מעלית וגישה למשאית. במקום הערכה לא מדויקת, אנו בודקים את הפרטים והתמונות ומתאמים מחיר הוגן וסופי מראש." },
         { q: "האם אריזה כלולה בהובלה?", a: "לא. אנו מגיעים לאסוף חפצים שכבר מוכנים להעמסה. לפי בקשה ניתן לארגן צוות נפרד לסיוע באריזה לפני יום המעבר, בתיאום ובתשלום נפרד." },
@@ -193,7 +235,7 @@
       pageDesc: "Apartment moves and careful transport for pre-packed boxes, furniture, and appliances across Haifa and the Krayot.",
       title: "Moving in Haifa and the Krayot",
       hero: "Careful transport for pre-packed boxes, furniture, and appliances. We review your inventory, floors, lifts, and access at both addresses ahead of moving day.",
-      preloaderLabel: "Loading scene",
+      preloaderLabel: "Loading 2K scene",
       scrollHint: "Scroll to explore",
       skip: "Skip to content",
       services: "Services",
@@ -202,9 +244,26 @@
       inquiry: "Discuss your move",
       whatsapp: "Message on WhatsApp",
       film: "Watch how we move",
+      play2k: "2K Film",
+      pause2k: "Pause",
       soundLabel: "Sound",
       soundPlaying: "Sound on",
       soundFailed: "Audio couldn’t load. Please try again.",
+      trustItems: [
+        "Haifa, Krayot, Nesher, Tirat Carmel & Akko",
+        "English · עברית · Русский",
+        "Final quote upfront — zero surprises",
+        "Careful transport for boxes, furniture & appliances",
+      ],
+      ariaNav: "Main navigation",
+      ariaLang: "Choose language",
+      ariaPrev: "Previous card",
+      ariaNext: "Next card",
+      ariaMap: "Interactive service map of Haifa and the Krayot",
+      ariaTrust: "Why K&D Moving",
+      ariaMobileBar: "Quick contact",
+      ariaBoxMinus: "Decrease boxes by 5",
+      ariaBoxPlus: "Increase boxes by 5",
       serviceEyebrow: "Transport services",
       serviceTitle: "What we move",
       serviceIntro: "We focus on the transport itself: careful loading of ready items, secure stowage in the truck, and placement in your new home.",
@@ -242,13 +301,16 @@
       packingOption: "Need a separate crew to pack the apartment before moving day (quoted separately)",
       formFrom: "Moving from",
       formTo: "Moving to",
+      formFromFloor: "Floor (pickup)",
+      formToFloor: "Floor (dropoff)",
+      formFloorHint: "e.g. 3",
       formArea: "City or neighbourhood",
       formName: "Name",
       formPhone: "Phone number",
       formDate: "Preferred date",
       formOptional: "optional",
       formDetails: "Extra details",
-      formDetailHint: "Mention floors, narrow hallways, or anything special about your items.",
+      formDetailHint: "Mention street, lift size, narrow hallways, or anything special.",
       openDraft: "Open in WhatsApp",
       copySummary: "Copy summary",
       copied: "Summary copied. Paste it into WhatsApp or SMS.",
@@ -261,6 +323,7 @@
       sAccess: "Access",
       sPacking: "Packing",
       sPackingYes: "Separate pre-move packing crew requested",
+      sFloor: "floor",
       questions: [
         { q: "Why is there no automated price calculator?", a: "Real moving costs depend on exact items, floors, lift size, stairs, and truck parking. Instead of a misleading guess, we quickly review your list and photos and confirm a clear final price beforehand." },
         { q: "Is apartment packing included?", a: "No. We collect boxes and items that are ready to load. If you need help packing beforehand, we can arrange a separate helper crew — scheduled and priced separately." },
@@ -270,6 +333,19 @@
     },
   };
 
+  function captureAttribution() {
+    const params = new URLSearchParams(location.search);
+    const src = params.get("utm_source") || (params.get("fbclid") ? "meta" : params.get("gclid") ? "google" : "");
+    const camp = params.get("utm_campaign") || "";
+    const tag = [src, camp].filter(Boolean).join("/");
+    if (tag) {
+      try { sessionStorage.setItem("kd_utm_ref", tag.slice(0, 64)); } catch {}
+      return tag.slice(0, 64);
+    }
+    try { return sessionStorage.getItem("kd_utm_ref") || ""; } catch { return ""; }
+  }
+  const UTM_REF = captureAttribution();
+
   function getInitialLang() {
     const q = new URLSearchParams(location.search).get("lang");
     if (q === "ru" || q === "he" || q === "en") return q;
@@ -277,6 +353,9 @@
       const saved = localStorage.getItem("kd_lang");
       if (saved === "ru" || saved === "he" || saved === "en") return saved;
     } catch {}
+    const nav = (navigator.language || "").toLowerCase();
+    if (nav.startsWith("he") || nav.startsWith("iw")) return "he";
+    if (nav.startsWith("en")) return "en";
     return "ru";
   }
 
@@ -294,6 +373,8 @@
   const root = document.getElementById("top");
   const fromInput = document.getElementById("kd-from-input");
   const toInput = document.getElementById("kd-to-input");
+  const fromFloorInput = document.getElementById("kd-from-floor");
+  const toFloorInput = document.getElementById("kd-to-floor");
   const nameInput = document.getElementById("kd-name-input");
   const phoneInput = document.getElementById("kd-phone-input");
   const dateInput = document.getElementById("kd-date-input");
@@ -320,18 +401,42 @@
       btn.setAttribute("aria-pressed", btn.dataset.lang === state.lang ? "true" : "false");
     });
 
+    // Fully localize ARIA labels across RU / HE / EN
+    document.getElementById("kd-main-nav").setAttribute("aria-label", c.ariaNav);
+    document.getElementById("kd-lang-group").setAttribute("aria-label", c.ariaLang);
+    document.getElementById("kd-rail-prev").setAttribute("aria-label", c.ariaPrev);
+    document.getElementById("kd-rail-next").setAttribute("aria-label", c.ariaNext);
+    document.getElementById("kd-map-svg").setAttribute("aria-label", c.ariaMap);
+    document.getElementById("kd-trust-strip").setAttribute("aria-label", c.ariaTrust);
+    document.getElementById("kd-mobile-bar").setAttribute("aria-label", c.ariaMobileBar);
+    document.getElementById("kd-box-minus").setAttribute("aria-label", c.ariaBoxMinus);
+    document.getElementById("kd-box-plus").setAttribute("aria-label", c.ariaBoxPlus);
+
     fromInput.placeholder = c.formArea;
     toInput.placeholder = c.formArea;
+    fromFloorInput.placeholder = c.formFloorHint;
+    toFloorInput.placeholder = c.formFloorHint;
     detailsInput.placeholder = c.formDetailHint;
     if (state.fromId) fromInput.value = c.mapCities[state.fromId];
     if (state.toId) toInput.value = c.mapCities[state.toId];
 
-    const quickUrl = WA_BASE + "?text=" + encodeURIComponent(c.greeting);
+    const quickText = UTM_REF ? `${c.greeting}\n[ref: ${UTM_REF}]` : c.greeting;
+    const quickUrl = WA_BASE + "?text=" + encodeURIComponent(quickText);
     document.getElementById("kd-quick-wa").href = quickUrl;
     document.getElementById("kd-mobile-wa").href = quickUrl;
 
     document.getElementById("kd-rail-prev").firstElementChild.textContent = rtl ? "→" : "←";
     document.getElementById("kd-rail-next").firstElementChild.textContent = rtl ? "←" : "→";
+
+    // Trust strip
+    const trustGrid = document.getElementById("kd-trust-grid");
+    trustGrid.innerHTML = "";
+    c.trustItems.forEach((txt) => {
+      const el = document.createElement("div");
+      el.className = "kd-trust-item";
+      el.innerHTML = `<span class="kd-trust-dot" aria-hidden="true"></span><span>${txt}</span>`;
+      trustGrid.appendChild(el);
+    });
 
     // Services rail
     const rail = document.getElementById("kd-services-rail");
@@ -341,7 +446,7 @@
       card.className = "kd-editorial-card";
       card.innerHTML =
         `<div class="kd-card-media"><span class="kd-card-num" dir="ltr">${item.num}</span>` +
-        `<img src="${SERVICE_IMGS[idx]}" alt="" width="1280" height="720" loading="eager" decoding="async"></div>` +
+        `<img src="${SERVICE_IMGS[idx]}" alt="" width="1920" height="1080" loading="eager" decoding="async"></div>` +
         `<div class="kd-card-body"><h3>${item.title}</h3><p>${item.body}</p>` +
         `<a class="kd-card-link" href="#request" data-pick-service="${idx}">${c.serviceAction}<span aria-hidden="true">↗</span></a></div>`;
       rail.appendChild(card);
@@ -377,6 +482,7 @@
     renderAccessPills();
     renderFaq();
     updateAudioLabel();
+    updatePlayLabel();
   }
 
   function renderQuality() {
@@ -556,13 +662,15 @@
     const c = COPY[state.lang];
     const svc = c.servicesList[state.serviceIdx]?.title || "";
     const pickedItems = [...state.items].map((i) => c.items[i]).filter(Boolean);
+    const fromVal = fromInput.value.trim() + (fromFloorInput.value.trim() ? `, ${c.sFloor} ${fromFloorInput.value.trim()}` : "");
+    const toVal = toInput.value.trim() + (toFloorInput.value.trim() ? `, ${c.sFloor} ${toFloorInput.value.trim()}` : "");
     const lines = [c.greeting];
     const pairs = [
       [c.services, svc],
       [c.formName, nameInput.value.trim()],
       [c.formPhone, phoneInput.value.trim()],
-      [c.formFrom, fromInput.value.trim()],
-      [c.formTo, toInput.value.trim()],
+      [c.formFrom, fromVal],
+      [c.formTo, toVal],
       [c.formDate, dateInput.value.trim()],
       [c.sBoxes, state.boxes > 0 ? String(state.boxes) : ""],
       [c.sItems, pickedItems.join(", ")],
@@ -572,6 +680,7 @@
     ];
     pairs.forEach(([k, v]) => { if (v) lines.push(`${k}: ${v}`); });
     lines.push(c.includePhotos);
+    if (UTM_REF) lines.push(`[ref: ${UTM_REF}]`);
     return lines.join("\n");
   }
 
@@ -653,12 +762,6 @@
     }
   });
 
-  document.getElementById("kd-scroll-film").addEventListener("click", (e) => {
-    e.preventDefault();
-    const sec = document.getElementById("cinema");
-    window.scrollTo({ top: sec.offsetTop + Math.round((sec.offsetHeight - window.innerHeight) * 0.24), behavior: "smooth" });
-  });
-
   // Vice-Coast Audio with smooth fade
   const audioEl = document.getElementById("kd-audio");
   const audioBtn = document.getElementById("kd-audio-btn");
@@ -672,7 +775,6 @@
     audioBtn.setAttribute("aria-pressed", on ? "true" : "false");
     audioLabel.textContent = on ? c.soundPlaying : c.soundLabel;
   }
-
   audioEl.addEventListener("play", updateAudioLabel);
   audioEl.addEventListener("pause", updateAudioLabel);
 
@@ -708,19 +810,84 @@
     }
   });
 
-  new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) { clearInterval(fadeTimer); audioEl.pause(); }
-  }).observe(document.getElementById("cinema"));
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) { clearInterval(fadeTimer); audioEl.pause(); }
+  // Native 2K 24fps Continuous Video Playback toggle (synced seamlessly with 2K Canvas Scroll)
+  const videoEl = document.getElementById("kd-video");
+  const playBtn = document.getElementById("kd-play-btn");
+  const playIcon = document.getElementById("kd-play-icon");
+  const playLabel = document.getElementById("kd-play-label");
+  let videoPlaying = false;
+
+  function updatePlayLabel() {
+    const c = COPY[state.lang];
+    playBtn.setAttribute("aria-pressed", videoPlaying ? "true" : "false");
+    playIcon.textContent = videoPlaying ? "❚❚" : "▶";
+    playLabel.textContent = videoPlaying ? c.pause2k : c.play2k;
+  }
+
+  function stop2kVideo() {
+    if (!videoPlaying) return;
+    videoPlaying = false;
+    videoEl.pause();
+    videoEl.classList.remove("is-playing");
+    updatePlayLabel();
+  }
+
+  async function toggle2kVideo() {
+    if (videoPlaying) {
+      stop2kVideo();
+      return;
+    }
+    try {
+      if (videoEl.readyState >= 1 && isFinite(videoEl.duration)) {
+        videoEl.currentTime = Math.min(videoEl.duration - 0.05, Math.max(0, currentP * videoEl.duration));
+      }
+      await videoEl.play();
+      videoPlaying = true;
+      videoEl.classList.add("is-playing");
+      updatePlayLabel();
+    } catch {
+      stop2kVideo();
+    }
+  }
+
+  playBtn.addEventListener("click", toggle2kVideo);
+  document.getElementById("kd-scroll-film").addEventListener("click", (e) => {
+    e.preventDefault();
+    const sec = document.getElementById("cinema");
+    if (!videoPlaying) {
+      window.scrollTo({ top: sec.offsetTop, behavior: "smooth" });
+      toggle2kVideo();
+    } else {
+      window.scrollTo({ top: sec.offsetTop + Math.round((sec.offsetHeight - window.innerHeight) * 0.25), behavior: "smooth" });
+    }
   });
 
-  // 60 FPS Canvas Frame Scrubbing + Preloader + Fendale clip-path reveal
+  // Stop 2K video & return to 2K canvas scrub immediately when user manually scrolls
+  addEventListener("wheel", () => { if (videoPlaying) stop2kVideo(); }, { passive: true });
+  addEventListener("touchmove", () => { if (videoPlaying) stop2kVideo(); }, { passive: true });
+
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) {
+      clearInterval(fadeTimer);
+      audioEl.pause();
+      stop2kVideo();
+    }
+  }).observe(document.getElementById("cinema"));
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      clearInterval(fadeTimer);
+      audioEl.pause();
+      stop2kVideo();
+    }
+  });
+
+  // True 2K (2560x1440) / Full HD (1920x1080) 60 FPS Canvas Scroll Engine
   const cinema = document.getElementById("cinema");
   const canvas = document.getElementById("kd-canvas");
   const ctx = canvas.getContext("2d", { alpha: false });
   const heroCopy = document.getElementById("kd-hero-copy");
   const beam = document.getElementById("kd-progress-beam");
+  const dots = [...document.querySelectorAll("#kd-progress-dots i")];
   const cue = document.getElementById("kd-scroll-cue");
   const preloader = document.getElementById("kd-preloader");
   const preloadFill = document.getElementById("kd-preload-fill");
@@ -736,10 +903,8 @@
   const requested = new Array(FRAME_COUNT + 1).fill(false);
   let targetP = 0, currentP = 0, lastFrame = -1, lastW = 0, lastH = 0;
 
-  const initialBatch = [1];
-  for (let i = 2; i <= 10; i++) initialBatch.push(i);
-  for (let i = 16; i <= FRAME_COUNT; i += 8) initialBatch.push(i);
-  if (!initialBatch.includes(FRAME_COUNT)) initialBatch.push(FRAME_COUNT);
+  // Instant crisp frame 1 + 12 spread keyframes for fast start
+  const initialBatch = [1, 2, 3, 4, 5, 16, 32, 48, 64, 88, 112, 144, FRAME_COUNT];
   let initCount = 0;
   let loaderClosed = false;
 
@@ -749,28 +914,37 @@
     preloadFill.style.width = "100%";
     preloadPct.textContent = "100%";
     preloader.classList.add("is-done");
-    setTimeout(() => { preloader.hidden = true; }, 360);
+    setTimeout(() => { preloader.hidden = true; }, 320);
   }
 
   function frameSrc(idx) {
     const p = String(Math.max(1, Math.min(FRAME_COUNT, idx))).padStart(4, "0");
-    return ASSET_BASE + (mobileMode ? "frames-mobile/frame_" : "frames/frame_") + p + ".webp";
+    return ASSET_BASE + (mobileMode ? "frames-hd/frame_" : "frames-2k/frame_") + p + ".webp";
   }
 
   function drawCover(img, p) {
     const rect = canvas.getBoundingClientRect();
-    const dpr = Math.min(devicePixelRatio || 1, mobileMode ? 1.5 : 2);
-    const cw = Math.max(1, Math.round(rect.width * dpr));
-    const ch = Math.max(1, Math.round(rect.height * dpr));
+    const dpr = Math.min(devicePixelRatio || 1, mobileMode ? 2 : 2.5);
+    const maxW = mobileMode ? 1920 : 2560;
+    const maxH = mobileMode ? 1080 : 1440;
+    let cw = Math.max(1, Math.round(rect.width * dpr));
+    let ch = Math.max(1, Math.round(rect.height * dpr));
+    if (cw > maxW || ch > maxH) {
+      const cap = Math.min(maxW / cw, maxH / ch);
+      cw = Math.max(1, Math.round(cw * cap));
+      ch = Math.max(1, Math.round(ch * cap));
+    }
     if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
-    const iw = img.naturalWidth || 1440;
-    const ih = img.naturalHeight || 810;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    const iw = img.naturalWidth || maxW;
+    const ih = img.naturalHeight || maxH;
     const scale = Math.max(cw / iw, ch / ih);
     const dw = iw * scale;
     const dh = ih * scale;
     const introW = Math.max(0, 1 - p / 0.18);
-    const fx = mobileMode ? 0.48 : 0.5;
-    const fy = mobileMode ? 0.04 + (1 - introW) * 0.42 : 0.02 + (1 - introW) * 0.48;
+    const fx = mobileMode ? 0.47 : 0.5;
+    const fy = mobileMode ? 0.04 + (1 - introW) * 0.4 : 0.02 + (1 - introW) * 0.46;
     ctx.drawImage(img, (cw - dw) * fx, (ch - dh) * fy, dw, dh);
     lastW = cw;
     lastH = ch;
@@ -797,38 +971,38 @@
       if (isInit) {
         initCount++;
         const pct = Math.min(100, Math.round((initCount / initialBatch.length) * 100));
-        preloadFill.style.width = Math.max(12, pct) + "%";
+        preloadFill.style.width = Math.max(16, pct) + "%";
         preloadPct.textContent = pct + "%";
-        if (initCount >= Math.min(14, initialBatch.length)) closeLoader();
+        if (initCount >= Math.min(7, initialBatch.length)) closeLoader();
       }
       if (idx === 1 && lastFrame < 0) { drawCover(im, 0); lastFrame = 1; }
     };
     im.onerror = () => {
-      if (isInit) { initCount++; if (initCount >= Math.min(14, initialBatch.length)) closeLoader(); }
+      if (isInit) { initCount++; if (initCount >= Math.min(7, initialBatch.length)) closeLoader(); }
     };
     im.src = frameSrc(idx);
   }
 
   initialBatch.forEach((i) => loadFrame(i, true));
-  setTimeout(closeLoader, 1150);
+  setTimeout(closeLoader, 950);
 
   let bgIdx = 1;
   function pumpBg() {
     if (reduceMotion) return;
     const center = Math.max(1, Math.min(FRAME_COUNT, Math.round(currentP * (FRAME_COUNT - 1)) + 1));
     let q = 0;
-    for (let off = 0; off <= 16 && q < 6; off++) {
+    for (let off = 0; off <= 14 && q < 6; off++) {
       for (const cand of [center + off, center - off]) {
         if (cand >= 1 && cand <= FRAME_COUNT && !requested[cand]) { loadFrame(cand, false); q++; }
       }
     }
-    while (bgIdx <= FRAME_COUNT && q < 8) {
+    while (bgIdx <= FRAME_COUNT && q < 6) {
       if (!requested[bgIdx]) { loadFrame(bgIdx, false); q++; }
       bgIdx++;
     }
-    if (bgIdx <= FRAME_COUNT) setTimeout(pumpBg, 95);
+    if (bgIdx <= FRAME_COUNT) setTimeout(pumpBg, 110);
   }
-  if (!reduceMotion) setTimeout(pumpBg, 220);
+  if (!reduceMotion) setTimeout(pumpBg, 240);
 
   const stickyEl = cinema.querySelector(".kd-cinema-sticky");
   function tick() {
@@ -839,38 +1013,70 @@
     targetP = Math.max(0, Math.min(1, (stickyTop - rect.top) / scrollable));
     if (reduceMotion) {
       currentP = 0;
+    } else if (videoPlaying && videoEl.duration > 0) {
+      currentP = Math.max(0, Math.min(1, videoEl.currentTime / videoEl.duration));
     } else {
       currentP += (targetP - currentP) * 0.16;
       if (Math.abs(targetP - currentP) < 0.0004) currentP = targetP;
     }
 
     beam.style.transform = `scaleY(${Math.max(0.02, currentP)})`;
-    const ha = reduceMotion ? 1 : Math.max(0, Math.min(1, 1 - (currentP - 0.04) / 0.11));
+    dots.forEach((d) => {
+      const at = parseFloat(d.dataset.at || "0");
+      d.classList.toggle("is-lit", currentP >= at);
+    });
+
+    const ha = reduceMotion ? 1 : videoPlaying ? 0 : Math.max(0, Math.min(1, 1 - (currentP - 0.04) / 0.11));
     heroCopy.style.opacity = String(ha);
     heroCopy.style.transform = `translate3d(0, ${(1 - ha) * -18}px, 0)`;
     heroCopy.style.pointerEvents = ha > 0.15 ? "auto" : "none";
-    cue.style.opacity = String(reduceMotion ? 0 : Math.max(0, 1 - currentP / 0.05));
+    cue.style.opacity = String(reduceMotion || videoPlaying ? 0 : Math.max(0, 1 - currentP / 0.05));
 
-    // Fendale clip-path reveal
     if (!reduceMotion) {
       const rRect = revealSec.getBoundingClientRect();
       const rp = Math.max(0, Math.min(1, (innerHeight - rRect.top) / (innerHeight * 0.65)));
       revealSec.style.setProperty("--kd-reveal", rp.toFixed(3));
     }
 
-    const want = reduceMotion ? 1 : Math.max(1, Math.min(FRAME_COUNT, Math.round(currentP * (FRAME_COUNT - 1)) + 1));
-    const near = nearestLoaded(want);
-    const cr = canvas.getBoundingClientRect();
-    const dpr = Math.min(devicePixelRatio || 1, mobileMode ? 1.5 : 2);
-    const resized = Math.round(cr.width * dpr) !== lastW || Math.round(cr.height * dpr) !== lastH;
-    if (near > 0 && imgs[near] && (near !== lastFrame || resized)) {
-      drawCover(imgs[near], currentP);
-      lastFrame = near;
+    if (!videoPlaying) {
+      const want = reduceMotion ? 1 : Math.max(1, Math.min(FRAME_COUNT, Math.round(currentP * (FRAME_COUNT - 1)) + 1));
+      const near = nearestLoaded(want);
+      const cr = canvas.getBoundingClientRect();
+      const dpr = Math.min(devicePixelRatio || 1, mobileMode ? 2 : 2.5);
+      const maxW = mobileMode ? 1920 : 2560;
+      const maxH = mobileMode ? 1080 : 1440;
+      let cw = Math.max(1, Math.round(cr.width * dpr));
+      let ch = Math.max(1, Math.round(cr.height * dpr));
+      if (cw > maxW || ch > maxH) {
+        const cap = Math.min(maxW / cw, maxH / ch);
+        cw = Math.max(1, Math.round(cw * cap));
+        ch = Math.max(1, Math.round(ch * cap));
+      }
+      const resized = cw !== lastW || ch !== lastH;
+      if (near > 0 && imgs[near] && (near !== lastFrame || resized)) {
+        drawCover(imgs[near], currentP);
+        lastFrame = near;
+      }
     }
     requestAnimationFrame(tick);
   }
 
-  addEventListener("resize", () => { mobileMode = isMobile(); lastW = 0; lastH = 0; }, { passive: true });
+  addEventListener("resize", () => {
+    const nextMobile = isMobile();
+    if (nextMobile !== mobileMode) {
+      mobileMode = nextMobile;
+      imgs.fill(null);
+      loaded.fill(false);
+      requested.fill(false);
+      bgIdx = 1;
+      lastFrame = -1;
+      initialBatch.forEach((i) => loadFrame(i, false));
+      if (!reduceMotion) setTimeout(pumpBg, 150);
+    }
+    lastW = 0;
+    lastH = 0;
+  }, { passive: true });
+
   renderAll();
   requestAnimationFrame(tick);
 })();
