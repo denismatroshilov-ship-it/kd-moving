@@ -189,6 +189,7 @@
         { tab: "Упаковка и сдача квартиры (Пинуй)", title: "Упаковка вещей, сдача съёмной квартиры и вывоз мебели (Пинуй)", body: "Доставляем стартовые наборы коробок и пластиковые Eco-Box заранее. Отдельной опцией организуем упаковку бригадой, демонтаж ТВ и карнизов, шпаклёвку отверстий перед сдачей квартиры хозяину и официальный вынос старой мебели (Пинуй)." },
       ],
       requestEyebrow: "Умный чек-лист · Без скрытых доплат",
+      requestTitle: "Соберите список и получите точную цену",
       requestIntro: "Отметьте формат, маршрут, этажи, вещи и нужные допуслуги. Мы не показываем «примерные» цифры с калькулятора — проверяем список и 2–3 фото и фиксируем честную стоимость за 5 минут.",
       noCalcNote: "Оплата удобным способом: Bit, PayBox, наличные или перевод, выдаём квитанцию (Хешбонит).",
       whatsapp: "Написать в WhatsApp",
@@ -413,6 +414,7 @@
         { tab: "אריזה ופינוי דירה", title: "אריזת דירה, הכנה למסירה לבעל הבית ופינוי רהיטים", body: "מספקים ערכות ארגזים וארגזי פלסטיק להשכרה. בנוסף ניתן להזמין צוות אריזה, הורדת טלוויזיות ווילונות, שפכטל לפני מסירת דירה שכורה ופינוי רהיטים ישנים." },
       ],
       requestEyebrow: "צ׳ק-ליסט חכם · ללא הפתעות",
+      requestTitle: "בנו רשימה וקבלו מחיר מדויק",
       requestIntro: "סמנו את סוג ההובלה, המסלול, הקומות, הפריטים והתוספות. אין מחשבון אוטומטי מטעה — בודקים את הרשימה ו-2–3 תמונות ונותנים מחיר סופי תוך 5 דקות.",
       noCalcNote: "תשלום נוח ב-Bit, PayBox, מזומן או העברה בנקאית. מפיקים חשבונית / קבלה.",
       whatsapp: "כתבו לנו בוואטסאפ",
@@ -637,6 +639,7 @@
         { tab: "Packing & Handover", title: "Pre-move packing, rental handover & Pinuy removal", body: "Pre-move box kits and 7-day Eco-Box rentals delivered to your door, plus optional packing crews, TV/curtain removal, spackling for landlord handover, and old furniture removal." },
       ],
       requestEyebrow: "Smart checklist · Zero surprises",
+      requestTitle: "Build your list & get an exact quote",
       requestIntro: "Choose your format, route, floors, items, and any paid add-ons. No misleading auto-calculator — we verify your list and 2–3 photos and lock in an honest price in 5 minutes.",
       noCalcNote: "Pay via Bit, PayBox, cash, or bank transfer. Official invoice (Heshbonit) available.",
       whatsapp: "Message on WhatsApp",
@@ -1559,6 +1562,7 @@
   const beam = document.getElementById("kd-progress-beam");
   const dots = [...document.querySelectorAll("#kd-progress-dots i")];
   const cue = document.getElementById("kd-scroll-cue");
+  const skipBtn = document.getElementById("kd-skip-scene");
   const storyCards = [
     document.getElementById("kd-story-0"),
     document.getElementById("kd-story-1"),
@@ -1683,6 +1687,9 @@
     heroCopy.style.transform = `translate3d(0, ${(1 - ha) * -18}px, 0)`;
     heroCopy.style.pointerEvents = ha > 0.15 ? "auto" : "none";
     cue.style.opacity = String(reduceMotion ? 0 : Math.max(0, 1 - currentP / 0.06));
+    if (skipBtn) {
+      skipBtn.classList.toggle("is-scrolled", currentP >= 0.14);
+    }
 
     // Scroll-triggered Story Overlays (Steps 01, 02, 03)
     const activeStory = reduceMotion
