@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://moving-whatsapp-website-interactive-jq58r3u4g8.openbot.site/sitemap.xml
