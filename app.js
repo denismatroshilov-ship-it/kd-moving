@@ -1,18 +1,19 @@
 (() => {
   "use strict";
 
+  const ASSET_BASE = new URL(".", (document.currentScript && document.currentScript.src) || location.href).href;
   const WA_BASE = "https://wa.me/972503200716";
   const FRAME_COUNT = 180;
   const SERVICE_IMGS = [
-    "./assets/card-delivery.webp",
-    "./assets/card-access.webp",
-    "./assets/card-boxes.webp",
-    "./assets/hero-poster.webp",
+    ASSET_BASE + "assets/card-delivery.webp",
+    ASSET_BASE + "assets/card-access.webp",
+    ASSET_BASE + "assets/card-boxes.webp",
+    ASSET_BASE + "assets/hero-poster.webp",
   ];
   const QUALITY_IMGS = [
-    "./assets/hero-poster.webp",
-    "./assets/card-route.webp",
-    "./assets/card-delivery.webp",
+    ASSET_BASE + "assets/hero-poster.webp",
+    ASSET_BASE + "assets/card-route.webp",
+    ASSET_BASE + "assets/card-delivery.webp",
   ];
 
   const MAP_POINTS = [
@@ -753,7 +754,7 @@
 
   function frameSrc(idx) {
     const p = String(Math.max(1, Math.min(FRAME_COUNT, idx))).padStart(4, "0");
-    return (mobileMode ? "./frames-mobile/frame_" : "./frames/frame_") + p + ".webp";
+    return ASSET_BASE + (mobileMode ? "frames-mobile/frame_" : "frames/frame_") + p + ".webp";
   }
 
   function drawCover(img, p) {
@@ -788,6 +789,7 @@
     if (idx < 1 || idx > FRAME_COUNT || requested[idx]) return;
     requested[idx] = true;
     const im = new Image();
+    im.crossOrigin = "anonymous";
     im.decoding = "async";
     im.onload = () => {
       imgs[idx] = im;
