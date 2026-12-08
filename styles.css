@@ -912,7 +912,13 @@ button, input, textarea { font: inherit; }
   .kd-mobile-wa { color: var(--kd-cyan); font-weight: 700; font-size: 0.92rem; text-decoration: none; min-height: 2.75rem; display: inline-flex; align-items: center; gap: 0.3rem; }
 }
 @media (max-width: 440px) { .kd-field-pair { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 350px) { .kd-client-languages button { padding-inline: 0.28rem; font-size: 0.7rem; } }
+@media (max-width: 380px) {
+  .kd-shell { padding-inline: 0.72rem; }
+  .kd-brand { font-size: 0.8rem; gap: 0.35rem; }
+  .kd-brand-badge { padding: 0.18rem 0.4rem; font-size: 0.72rem; }
+  .kd-client-languages { gap: 0.1rem; }
+  .kd-client-languages button { padding: 0.22rem 0.36rem; min-height: 2.1rem; font-size: 0.68rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   .kd-cinema-track { height: 100dvh; }
   .kd-services-reveal { clip-path: none; }

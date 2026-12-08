@@ -926,7 +926,7 @@
     const rect = canvas.getBoundingClientRect();
     const dpr = Math.min(devicePixelRatio || 1, mobileMode ? 2 : 2.5);
     const maxW = mobileMode ? 1920 : 2560;
-    const maxH = mobileMode ? 1080 : 1440;
+    const maxH = mobileMode ? 1680 : 1440;
     let cw = Math.max(1, Math.round(rect.width * dpr));
     let ch = Math.max(1, Math.round(rect.height * dpr));
     if (cw > maxW || ch > maxH) {
